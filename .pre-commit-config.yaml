@@ -12,7 +12,7 @@ repos:
       - id: check-executables-have-shebangs
       - id: check-symlinks
       - id: check-yaml
-        files: ^ansible/vars/
+        files: ^ansible/
       - id: destroyed-symlinks
       - id: detect-private-key
       - id: end-of-file-fixer

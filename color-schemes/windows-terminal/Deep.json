@@ -1,5 +1,5 @@
 {
-  "name": "deep",
+  "name": "Deep",
   "black": "#000000",
   "red": "#d70005",
   "green": "#1cd915",
@@ -17,5 +17,7 @@
   "brightCyan": "#8df9ff",
   "brightWhite": "#ffffff",
   "background": "#090909",
-  "foreground": "#cdcdcd"
+  "foreground": "#cdcdcd",
+  "cursorColor": "#d0d0d0",
+  "selectionBackground": "#780002"
 }

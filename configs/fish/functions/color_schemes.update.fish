@@ -37,5 +37,6 @@ function color_schemes.update -d "Read the latest from the colors.list file and 
         $command_cp -f "$color_scheme_folder/windowsterminal/$color.json" "$DFP/color-schemes/windows-terminal/$color.json" 2>/dev/null; or echo "Could not find color scheme [$color] for Windows Terminal"
         $command_cp -f "$color_scheme_folder/vscode/$color.json" "$DFP/color-schemes/vscode/$color.json" 2>/dev/null; or echo "Could not find color scheme [$color] for VS Code"
         $command_cp -f "$color_scheme_folder/schemes/$color.itermcolors" "$DFP/color-schemes/iterm/$color.itermcolors" 2>/dev/null; or echo "Could not find color scheme [$color] for iTerm2"
+        $command_cp -f "$color_scheme_folder/kitty/$color.conf" "$DFP/color-schemes/kitty/$color.conf" 2>/dev/null; or echo "Could not find color scheme [$color] for Kitty"
     end
 end

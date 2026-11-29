@@ -11,8 +11,7 @@ configs/fish/fish_variables
 **/tls.*
 .build/
 .scratch/
-configs/nvim/plugin/packer_compiled.lua
+.host/
 
 **/node_modules/
 .yarn/*
-configs/lunar-vim/plugin/*

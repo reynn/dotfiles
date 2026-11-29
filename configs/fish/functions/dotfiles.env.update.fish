@@ -31,19 +31,19 @@ function dotfiles.env.update -d 'Setup global/universal variables'
         end
     end
 
+    set -Ux GFP "$HOME/git"
+    set -Ux DFP "$GFP/github.com/reynn/dotfiles"
+    set -Ux ZELLIJ_CONFIG_DIR "$DFP/configs/zellij"
+
     set -Ux SCRATCH_DIRECTORY "$DFP/.scratch"
     if not test -d $SCRATCH_DIRECTORY
         mkdir -p $SCRATCH_DIRECTORY
         touch $SCRATCH_DIRECTORY/scratch.{rs,go,py,yaml,json,toml,txt,md}
     end
 
-    set -Ux GFP "$HOME/git"
-    set -Ux DFP "$GFP/github.com/reynn/dotfiles"
-    set -Ux ZELLIJ_CONFIG_DIR "$DFP/configs/zellij"
-
     ## Language versions
-    set -Ux LANGUAGES_PYTHON_VERSION '3.11'
-    set -Ux LANGUAGES_GO_VERSION '1.20.4'
+    set -Ux LANGUAGES_PYTHON_VERSION '3.14'
+    set -Ux LANGUAGES_GO_VERSION '1.27.4'
     set -Ux LANGUAGES_RUST_VERSION '1.69.0'
     set -Ux LANGUAGES_NODE_VERSION '19.4.0'
 

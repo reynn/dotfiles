@@ -9,13 +9,14 @@ function dotfiles.path.update -d "Setup the fish_user_path variable"
         set arch amd64
     end
 
-    set -l go_version_path "$HOME/.gimme/versions/go$LANGUAGES_GO_VERSION.$os_name.$arch/bin"
     set -l node_version_path "$HOME/.local/share/nvm/v$LANGUAGES_NODE_VERSION/bin"
     set -l node_pnpm_path "$HOME/Library/pnpm"
 
     # These will add to the fish_user_paths only if necessary
     path.replace "$PYTHON_USER_HOME/bin" 2
     set -l user_paths "$DFP/scripts" "$HOME/.local/bin" "$HOME/.cargo/bin" "$HOME/go/bin"
+
+    # check for vers and configure
     if test -e (which vers)
         set -a user_paths (vers env -n global -s fish --bare-path)
     end
@@ -29,12 +30,6 @@ function dotfiles.path.update -d "Setup the fish_user_path variable"
         else
             __log debug "Skipped adding '$u_path'"
         end
-    end
-
-    __log debug "Checking for Go version path: $go_version_path"
-    if test -e "$go_version_path"
-        path.replace "$go_version_path" 2
-        set -Ux GOROOT (dirname $go_version_path)
     end
 
     __log debug "Checking for Node version path: $node_version_path"
@@ -54,10 +49,5 @@ function dotfiles.path.update -d "Setup the fish_user_path variable"
     __log debug "Checking for Cargo install"
     if command.is_available -c cargo
         fish_add_path "$HOME/.cargo/bin"
-    end
-
-    __log debug "Checking for Rancher Desktop"
-    if test -d "$HOME/.rd/bin"
-        fish_add_path -a "$HOME/.rd/bin"
     end
 end

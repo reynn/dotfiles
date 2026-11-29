@@ -7,7 +7,7 @@ function vim.config -d 'Configure NeoVIM'
     set -l CONFIGURATIONS
 
     function ___usage
-        set -l help_args -a 'Cleanup files and reinstall AstroNvim [**UNSTABLE**]'
+        set -l help_args -a "Cleanup files and reinstall $NVIM_CONFIG"
         set -a help_args -f 'C|clean|Clean all directories (complete uninstall)|true'
         __dotfiles_help $help_args
     end
