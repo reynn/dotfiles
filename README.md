@@ -23,7 +23,7 @@ This will run the installation script and setup all necessary dependencies and l
 
 | Config          | Link                                     |
 | --------------- | ---------------------------------------- |
-| Terminal        | [WezTerm](configs/wezterm/readme.md)     |
+| Terminal        | [Kitty](configs/kitty/kitty.conf)        |
 | Shell           | [Fish Shell](configs/fish/readme.md)     |
 | Multiplexer     | [Zellij](configs/zellij/readme.md)       |
-| Neo(Vim) Config | [AstroNvim](configs/astronvim/readme.md) |
+| Neo(Vim) Config | [LazyVim](configs/lazyvim/README.md)     |

@@ -38,6 +38,11 @@ function aws.ec2_instance.create -d "Create an instance in AWS"
         end
     end
 
+    if not test -f "$cfn_template"
+        __log error "CFN template [$cfn_template] does not exist"
+        return 1
+    end
+
     __log debug "aws cloudformation deploy --stack-name $stack_name--template-file "$cfn_template""
     cat $cfn_template
 end

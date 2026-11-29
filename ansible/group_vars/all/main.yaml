@@ -21,9 +21,6 @@ git_repos:
   - repo: "git@github.com:reynn/dotfiles.git"
     dest: "{{ dotfiles_path }}"
     ignore_errors: "yes"
-  - repo: https://github.com/dexpota/kitty-themes
-    dest: "{{ github_path }}/dexpota/kitty-themes"
-    ignore_errors: "yes"
 
 # ------------
 # Maps
@@ -61,6 +58,9 @@ to_create:
     state: link
   - dest: "{{ ansible_facts['user_dir'] }}/.config/kitty/kitty.conf"
     src: "{{ dotfiles_path }}/configs/kitty/kitty.conf"
+    state: link
+  - dest: "{{ ansible_facts['user_dir'] }}/.config/kitty/themes"
+    src: "{{ dotfiles_path }}/color-schemes/kitty"
     state: link
   - dest: "{{ ansible_facts['user_dir'] }}/.config/lsd"
     src: "{{ dotfiles_path }}/configs/lsd"
