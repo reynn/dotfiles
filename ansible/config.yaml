@@ -7,7 +7,7 @@
     - add_host:
         name: "localhost"
         groups:
-          - "{{ ansible_os_family | lower }}"
+          - "{{ ansible_facts['os_family'] | lower }}"
       tags:
         - always
     - gather_facts:

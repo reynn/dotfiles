@@ -1,7 +1,7 @@
 - name: "Create SSH Private Keys"
   ansible.builtin.copy:
     content: "{{ item.private_key }}"
-    dest: "{{ ansible_user_dir }}/.ssh/keys/{{ item.host }}"
+    dest: "{{ ansible_facts['user_dir'] }}/.ssh/keys/{{ item.host }}"
     mode: "u=rw,g=,o="
   loop: "{{ ssh_keys }}"
   loop_control:
@@ -10,7 +10,7 @@
 - name: "Create SSH Public Keys"
   ansible.builtin.copy:
     content: "{{ item.public_key }}"
-    dest: "{{ ansible_user_dir }}/.ssh/keys/{{ item.host }}.pub"
+    dest: "{{ ansible_facts['user_dir'] }}/.ssh/keys/{{ item.host }}.pub"
     mode: "u=rw,g=r,o=r"
   loop: "{{ ssh_keys }}"
   loop_control:
@@ -23,7 +23,7 @@
     hostname: "{{ item.hostname }}"
     identity_file: "{{ item.identity_file | default(omit) }}"
     port: "{{ item.port | default(22) }}"
-    ssh_config_file: "{{ ansible_user_dir }}/.ssh/config"
+    ssh_config_file: "{{ ansible_facts['user_dir'] }}/.ssh/config"
     state: present
   loop: "{{ ssh_hosts }}"
   loop_control:
