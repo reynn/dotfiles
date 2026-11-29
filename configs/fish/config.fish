@@ -20,6 +20,7 @@ alias history 'builtin history --show-time="%m/%e %H:%M:%S | "'
 alias l 'lsd -l'
 alias ll 'l --tree'
 alias lg lazygit
+alias cyberdrop-dl 'uvx --python 3.13 cyberdrop-dl-patched'
 
 # Abbreviations
 abbr --add dotdot --regex '^\.\.+$' --function dot_dot_expand

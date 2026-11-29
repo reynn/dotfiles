@@ -36,7 +36,7 @@
       tags:
         - golang
         - go
-  when: packages.go
+  when: packages.go | length > 0
   tags:
     - always
 
@@ -47,7 +47,7 @@
       tags:
         - node
         - npm
-  when: packages.npm
+  when: packages.npm | length > 0
   tags:
     - always
 
@@ -58,7 +58,7 @@
       tags:
         - python
         - pip
-  when: packages.pip
+  when: packages.pip | length > 0
   tags:
     - always
 
@@ -69,7 +69,7 @@
       tags:
         - rust
         - cargo
-  when: packages.cargo
+  when: packages.cargo | length > 0
   tags:
     - always
 
@@ -88,10 +88,10 @@
 - name: "Downloading scripts"
   ansible.builtin.get_url:
     url: "{{ item.url }}"
-    dest: "{{ item.dir | default(ansible_user_dir + '/.local/bin') }}/{{ item.name }}"
+    dest: "{{ item.dir | default(ansible_facts['user_dir'] + '/.local/bin') }}/{{ item.name }}"
     mode: u=rwx,g=rx,o=rx
-    owner: "{{ ansible_user_uid | quote }}"
-    group: "{{ ansible_user_gid | quote }}"
+    owner: "{{ ansible_facts['user_uid'] | quote }}"
+    group: "{{ ansible_facts['user_gid'] | quote }}"
   register: base_script_downloads
   when: item.url is defined
   loop: "{{ scripts + os_scripts | default([]) }}"

@@ -1,0 +1,341 @@
+hide_cursor_while_typing = false
+
+[color_schemes.afterglow.bright]
+black = "#636363"
+blue = "#7eaac7"
+cyan = "#86d3ce"
+green = "#909d63"
+magenta = "#aa6292"
+red = "#bc5653"
+white = "#f7f7f7"
+yellow = "#ebc17a"
+
+[color_schemes.afterglow.cursor]
+cursor = "#d9d9d9"
+text = "#2c2c2c"
+
+[color_schemes.afterglow.dim]
+black = "#232323"
+blue = "#556b79"
+cyan = "#5c8482"
+green = "#5e6547"
+magenta = "#6e4962"
+red = "#74423f"
+white = "#828282"
+yellow = "#8b7653"
+
+[color_schemes.afterglow.normal]
+black = "#1c1c1c"
+blue = "#7eaac7"
+cyan = "#86d3ce"
+green = "#909d63"
+magenta = "#aa6292"
+red = "#bc5653"
+white = "#cacaca"
+yellow = "#ebc17a"
+
+[color_schemes.afterglow.primary]
+background = "#2c2c2c"
+bright_background = "#3a3a3a"
+bright_foreground = "#d9d9d9"
+dim_background = "#202020"
+dim_foreground = "#dbdbdb"
+foreground = "#d6d6d6"
+
+[color_schemes.ayu_dark.bright]
+black = "#686868"
+blue = "#59C2FF"
+cyan = "#95E6CB"
+green = "#C2D94C"
+magenta = "#FFEE99"
+red = "#F07178"
+white = "#FFFFFF"
+yellow = "#FFB454"
+
+[color_schemes.ayu_dark.normal]
+black = "#01060E"
+blue = "#53BDFA"
+cyan = "#90E1C6"
+green = "#91B362"
+magenta = "#FAE994"
+red = "#EA6C73"
+white = "#C7C7C7"
+yellow = "#F9AF4F"
+
+[color_schemes.ayu_dark.primary]
+background = "#0A0E14"
+foreground = "#B3B1AD"
+
+[color_schemes.gruvbox_dark.bright]
+black = "#7f7061"
+blue = "#719586"
+cyan = "#7db669"
+green = "#aab01e"
+magenta = "#c77089"
+red = "#f73028"
+white = "#e6d4a3"
+yellow = "#f7b125"
+
+[color_schemes.gruvbox_dark.cursor]
+cursor = "#e6d4a3"
+text = "#1e1e1e"
+
+[color_schemes.gruvbox_dark.normal]
+black = "#1e1e1e"
+blue = "#377375"
+cyan = "#578e57"
+green = "#868715"
+magenta = "#a04b73"
+red = "#be0f17"
+white = "#978771"
+yellow = "#cc881a"
+
+[color_schemes.gruvbox_dark.primary]
+background = "#1e1e1e"
+foreground = "#e6d4a3"
+
+[color_schemes.gruvbox_dark.selection]
+background = "#e6d4a3"
+text = "#534a42"
+
+[color_schemes.gruvbox_flat_dark.bright]
+aqua = "#89b482"
+black = "#17191a"
+blue = "#7daea3"
+green = "#a9b665"
+magenta = "#d3869b"
+red = "#ea6962"
+white = "#d4be98"
+yellow = "#d8a657"
+
+[[color_schemes.gruvbox_flat_dark.indexed_colors]]
+color = "#e78a4e"
+index = 16
+
+[[color_schemes.gruvbox_flat_dark.indexed_colors]]
+color = "#c14a4a"
+index = 17
+
+[color_schemes.gruvbox_flat_dark.normal]
+aqua = "#89b482"
+black = "#1D2021"
+blue = "#7daea3"
+green = "#a9b665"
+magenta = "#d3869b"
+red = "#ea6962"
+white = "#d4be98"
+yellow = "#d8a657"
+
+[color_schemes.gruvbox_flat_dark.primary]
+background = "#1d2021"
+foreground = "#d4be98"
+
+[color_schemes.gruvbox_light.bright]
+black = "#928374"
+blue = "#076678"
+cyan = "#427b58"
+green = "#79740e"
+magenta = "#8f3f71"
+red = "#9d0006"
+white = "#3c3836"
+yellow = "#b57614"
+
+[color_schemes.gruvbox_light.normal]
+black = "#fbf1c7"
+blue = "#458588"
+cyan = "#689d6a"
+green = "#98971a"
+magenta = "#b16286"
+red = "#cc241d"
+white = "#7c6f64"
+yellow = "#d79921"
+
+[color_schemes.gruvbox_light.primary]
+background = "#fbf1c7"
+foreground = "#282828"
+
+[color_schemes.kangawa.bright]
+black = "#727169"
+blue = "#7fb4ca"
+cyan = "#7aa89f"
+green = "#98bb6c"
+magenta = "#938aa9"
+red = "#e82424"
+white = "#dcd7ba"
+yellow = "#e6c384"
+
+[[color_schemes.kangawa.indexed_colors]]
+color = "#ffa066"
+index = 16
+
+[[color_schemes.kangawa.indexed_colors]]
+color = "#ff5d62"
+index = 17
+
+[color_schemes.kangawa.normal]
+black = "#090618"
+blue = "#7e9cd8"
+cyan = "#6a9589"
+green = "#76946a"
+magenta = "#957fb8"
+red = "#c34043"
+white = "#c8c093"
+yellow = "#c0a36e"
+
+[color_schemes.kangawa.primary]
+background = "#1f1f28"
+foreground = "#dcd7ba"
+
+[color_schemes.kangawa.selection]
+background = "#2d4f67"
+foreground = "#c8c093"
+
+[color_schemes.material.bright]
+black = "#4e4e4e"
+blue = "#82aaff"
+cyan = "#89ddff"
+green = "#c3e88d"
+magenta = "#f07178"
+red = "#ff5370"
+white = "#ffffff"
+yellow = "#ffcb6b"
+
+[color_schemes.material.normal]
+black = "#000000"
+blue = "#6182b8"
+cyan = "#39adb5"
+green = "#91b859"
+magenta = "#ff5370"
+red = "#e53935"
+white = "#a0a0a0"
+yellow = "#ffb62c"
+
+[color_schemes.material.primary]
+background = "#263238"
+foreground = "#eeffff"
+
+[color_schemes.nord.bright]
+black = "#4c566a"
+blue = "#81a1c1"
+cyan = "#8fbcbb"
+green = "#a3be8c"
+magenta = "#b48ead"
+red = "#bf616a"
+white = "#eceff4"
+yellow = "#ebcb8b"
+
+[color_schemes.nord.cursor]
+cursor = "#d8dee9"
+text = "#2e3440"
+
+[color_schemes.nord.dim]
+black = "#373e4d"
+blue = "#68809a"
+cyan = "#6d96a5"
+green = "#809575"
+magenta = "#8c738c"
+red = "#94545d"
+white = "#aeb3bb"
+yellow = "#b29e75"
+
+[color_schemes.nord.normal]
+black = "#3b4252"
+blue = "#81a1c1"
+cyan = "#88c0d0"
+green = "#a3be8c"
+magenta = "#b48ead"
+red = "#bf616a"
+white = "#e5e9f0"
+yellow = "#ebcb8b"
+
+[color_schemes.nord.primary]
+background = "#2e3440"
+dim_foreground = "#a5abb6"
+foreground = "#d8dee9"
+
+[color_schemes.nord.search.bar]
+background = "#434c5e"
+foreground = "#d8dee9"
+
+[color_schemes.nord.search.matches]
+background = "#88c0d0"
+foreground = "CellBackground"
+
+[color_schemes.nord.selection]
+background = "#4c566a"
+text = "CellForeground"
+
+[color_schemes.nord.vi_mode_cursor]
+cursor = "#d8dee9"
+text = "#2e3440"
+
+[color_schemes.snazzy.bright]
+black = "#686868"
+blue = "#57c7ff"
+cyan = "#9aedfe"
+green = "#5af78e"
+magenta = "#ff6ac1"
+red = "#ff5c57"
+white = "#f1f1f0"
+yellow = "#f3f99d"
+
+[color_schemes.snazzy.normal]
+black = "#282a36"
+blue = "#57c7ff"
+cyan = "#9aedfe"
+green = "#5af78e"
+magenta = "#ff6ac1"
+red = "#ff5c57"
+white = "#f1f1f0"
+yellow = "#f3f99d"
+
+[color_schemes.snazzy.primary]
+background = "#282a36"
+foreground = "#eff0eb"
+
+[colors.bright]
+black = "#727169"
+blue = "#7fb4ca"
+cyan = "#7aa89f"
+green = "#98bb6c"
+magenta = "#938aa9"
+red = "#e82424"
+white = "#dcd7ba"
+yellow = "#e6c384"
+
+[[colors.indexed_colors]]
+color = "#ffa066"
+index = 16
+
+[[colors.indexed_colors]]
+color = "#ff5d62"
+index = 17
+
+[colors.normal]
+black = "#090618"
+blue = "#7e9cd8"
+cyan = "#6a9589"
+green = "#76946a"
+magenta = "#957fb8"
+red = "#c34043"
+white = "#c8c093"
+yellow = "#c0a36e"
+
+[colors.primary]
+background = "#1f1f28"
+foreground = "#dcd7ba"
+
+[colors.selection]
+background = "#2d4f67"
+foreground = "#c8c093"
+
+[cursor]
+style = "Block"
+
+[font]
+size = 14
+
+
+[window.dimensions]
+columns = 140
+lines = 45

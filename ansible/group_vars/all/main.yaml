@@ -1,8 +1,8 @@
 # ------------
 # Strings
 
-bins_dir: "{{ ansible_user_dir }}/.local/bin"
-git_path: "{{ ansible_user_dir }}/git"
+bins_dir: "{{ ansible_facts['user_dir'] }}/.local/bin"
+git_path: "{{ ansible_facts['user_dir'] }}/git"
 github_path: "{{ git_path }}/github.com"
 dotfiles_path: "{{ github_path }}/reynn/dotfiles"
 
@@ -21,84 +21,50 @@ git_repos:
   - repo: "git@github.com:reynn/dotfiles.git"
     dest: "{{ dotfiles_path }}"
     ignore_errors: "yes"
+  - repo: https://github.com/dexpota/kitty-themes
+    dest: "{{ github_path }}/dexpota/kitty-themes"
+    ignore_errors: "yes"
 
 # ------------
 # Maps
 packages:
-  cargo:
-    - name: cargo-edit
-      default_features: false
-      features:
-        - vendored-openssl
-    - name: lsd
-    - name: vers
-    - name: skim
-    - name: ripgrep
-  go:
-    - github.com/loov/goda@latest
-    - github.com/charmbracelet/gum@latest
-  npm:
-    - yarn
-    - quicktype
-  pip:
-    - ansible
-    - certifi
-    - httpie
-    - pre-commit
+  cargo: []
+  go: []
+  npm: []
+  pip: []
   system:
-    brew:
-      - graphviz
-    basic:
-      - curl
-      - wget
-      - zip
-      - unzip
-    pacman:
-      - gcc
-      - pulseaudio
-      - pkg-config
-      - openssl
-      - make
-      - cmake
-    apt:
-      - build-essential
-      - pkg-config
-      - libssl-dev
+    brew: []
+    basic: []
+    pacman: []
+    apt: []
     dnf: []
 
-scripts:
-  - name: installer.rustup
-    url: https://raw.githubusercontent.com/rust-lang/rustup/master/rustup-init.sh
-  - name: installer.lunarvim
-    url: https://raw.githubusercontent.com/lunarvim/lunarvim/master/utils/installer/install.sh
+scripts: []
 
 to_create:
-  - dest: "{{ ansible_user_dir }}/.ssh"
+  - dest: "{{ ansible_facts['user_dir'] }}/.ssh"
     state: directory
-  - dest: "{{ ansible_user_dir }}/.ssh/keys"
+  - dest: "{{ ansible_facts['user_dir'] }}/.ssh/keys"
     state: directory
-  - dest: "{{ ansible_user_dir }}/.config"
+  - dest: "{{ ansible_facts['user_dir'] }}/.config"
     state: directory
-  - dest: "{{ ansible_user_dir }}/.config/fish"
+  - dest: "{{ ansible_facts['user_dir'] }}/.config/fish"
     state: directory
-  - dest: "{{ ansible_user_dir }}/.config/fish/config.fish"
+  - dest: "{{ ansible_facts['user_dir'] }}/.config/fish/config.fish"
     src: "{{ dotfiles_path }}/configs/fish/config.fish"
     state: link
-  - dest: "{{ ansible_user_dir }}/.config/fish/fish_plugins"
+  - dest: "{{ ansible_facts['user_dir'] }}/.config/fish/fish_plugins"
     src: "{{ dotfiles_path }}/configs/fish/fish_plugins"
     state: link
   - dest: "{{ github_path }}/.gitconfig"
     src: "{{ dotfiles_path }}/configs/git/public_github"
     state: link
-  - dest: "{{ ansible_user_dir }}/.config/alacritty"
-    src: "{{ dotfiles_path }}/configs/alacritty"
+  - dest: "{{ ansible_facts['user_dir'] }}/.config/kitty/kitty.conf"
+    src: "{{ dotfiles_path }}/configs/kitty/kitty.conf"
     state: link
-  - dest: "{{ ansible_user_dir }}/.config/wezterm"
-    src: "{{ dotfiles_path }}/configs/wezterm"
-    state: link
-  - dest: "{{ ansible_user_dir }}/.config/lsd"
+  - dest: "{{ ansible_facts['user_dir'] }}/.config/lsd"
     src: "{{ dotfiles_path }}/configs/lsd"
     state: link
-  - dest: "{{ ansible_user_dir }}/revive.toml"
+  - dest: "{{ ansible_facts['user_dir'] }}/revive.toml"
     src: "{{ dotfiles_path }}/configs/revive.toml"
     state: link
