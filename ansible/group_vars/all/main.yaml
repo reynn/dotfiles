@@ -30,7 +30,12 @@ packages:
   npm: []
   pip: []
   system:
-    brew: []
+    brew:
+      - lsd
+      - kitty
+      - neovim
+      - lazygit
+      - visual-studio-code
     basic: []
     pacman: []
     apt: []

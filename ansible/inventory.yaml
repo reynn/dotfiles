@@ -3,11 +3,10 @@ all:
     localhost:
       ansible_host: 127.0.0.1
       ansible_connection: local
-      # ansible_python_interpreter: /usr/bin/python3
     mimikyu:
-      ansible_host: 10.0.0.2
+      ansible_host: 192.168.1.75
       ansible_user: reynn
-      ansible_private_key_file: "~/.ssh/keys/mimikyu"
+      ansible_private_key_file: "~/.ssh/keys/yggdrasil"
       ansible_connection: ssh
 
 media_server:

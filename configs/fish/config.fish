@@ -27,3 +27,6 @@ abbr --add dotdot --regex '^\.\.+$' --function dot_dot_expand
 abbr --add !! --position anywhere --function last_history_item
 
 # set fish_trace off
+
+# uv
+fish_add_path "/Users/reynn/.local/bin"
