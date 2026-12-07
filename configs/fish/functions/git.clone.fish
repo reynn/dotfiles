@@ -6,7 +6,7 @@ function git.clone -d "Clone repository to the layout used"
     ###########################################################
     set -x base_directory "$HOME/git"
     set -x git_host 'github.com'
-    set -x protocol ssh
+    set -x protocol https
     set -x repos
     set -x cd_into
     set -x recursive

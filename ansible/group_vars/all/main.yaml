@@ -36,6 +36,8 @@ packages:
       - neovim
       - lazygit
       - visual-studio-code
+      - helm
+      - kustomize
     basic: []
     pacman: []
     apt: []
